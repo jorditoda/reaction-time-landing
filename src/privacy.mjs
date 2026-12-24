@@ -11,7 +11,7 @@ export const privacy = {
     updated: 'Última actualización: {date}',
     summary: ['Tus tiempos se guardan en tu móvil.', 'No hay cuentas: no pedimos nombre ni correo.', 'Google recibe datos para mostrar anuncios y medir el uso de la app.'],
     sections: [
-      ['Datos que se quedan en tu móvil', `<p>La app guarda tus tiempos, tu historial, el color del coche y tus ajustes en el propio móvil. Nosotros no los recibimos como una lista de resultados tuyos. Si tienes activadas las copias de seguridad de Android, tu móvil puede guardar una copia en tu cuenta de Google.</p>`],
+      ['Datos que se quedan en tu móvil', `<p>La app guarda tus tiempos, tu historial, el color del coche y tus ajustes en el propio móvil. No se incluyen en las copias de seguridad de Android.</p>`],
       ['Datos que recibe Google', `<p>La app usa dos servicios de Google, que recogen datos de forma automática:</p>
 <table><thead><tr><th>Servicio</th><th>Qué recoge</th><th>Para qué</th></tr></thead><tbody>
 <tr><th>Google AdMob</th><td>Dirección IP, de la que se puede deducir tu zona aproximada; identificador de publicidad y otros identificadores de la app o del dispositivo; uso de la app y de los anuncios; datos de rendimiento y errores</td><td>Mostrar anuncios, medirlos y evitar fraudes</td></tr>
@@ -34,7 +34,7 @@ export const privacy = {
     updated: 'Última actualització: {date}',
     summary: ['Els teus temps es guarden al teu mòbil.', 'No hi ha comptes: no demanem nom ni correu.', 'Google rep dades per mostrar anuncis i mesurar l’ús de l’app.'],
     sections: [
-      ['Dades que es queden al teu mòbil', `<p>L’app guarda els teus temps, l’historial, el color del cotxe i la configuració al mateix mòbil. Nosaltres no els rebem com una llista de resultats teus. Si tens activades les còpies de seguretat d’Android, el mòbil en pot desar una còpia al teu compte de Google.</p>`],
+      ['Dades que es queden al teu mòbil', `<p>L’app guarda els teus temps, l’historial, el color del cotxe i la configuració al mateix mòbil. No s’inclouen a les còpies de seguretat d’Android.</p>`],
       ['Dades que rep Google', `<p>L’app fa servir dos serveis de Google, que recullen dades de manera automàtica:</p>
 <table><thead><tr><th>Servei</th><th>Què recull</th><th>Per a què</th></tr></thead><tbody>
 <tr><th>Google AdMob</th><td>Adreça IP, de la qual es pot deduir la teva zona aproximada; identificador de publicitat i altres identificadors de l’app o del dispositiu; ús de l’app i dels anuncis; dades de rendiment i errors</td><td>Mostrar anuncis, mesurar-los i evitar fraus</td></tr>
@@ -57,7 +57,7 @@ export const privacy = {
     updated: 'Last updated: {date}',
     summary: ['Your times are saved on your phone.', 'There are no accounts: we don’t ask for your name or email.', 'Google receives data to show ads and measure how the app is used.'],
     sections: [
-      ['Data that stays on your phone', `<p>The app saves your times, your history, your car color and your settings on the phone itself. We don’t receive them as a list of your results. If Android backup is turned on, your phone may keep a copy in your Google account.</p>`],
+      ['Data that stays on your phone', `<p>The app saves your times, your history, your car color and your settings on the phone itself. They aren’t included in Android backups.</p>`],
       ['Data Google receives', `<p>The app uses two Google services, which collect data automatically:</p>
 <table><thead><tr><th>Service</th><th>What it collects</th><th>Why</th></tr></thead><tbody>
 <tr><th>Google AdMob</th><td>IP address, which can be used to estimate your general location; advertising ID and other app or device identifiers; how you use the app and its ads; performance and crash data</td><td>To show ads, measure them and prevent fraud</td></tr>
