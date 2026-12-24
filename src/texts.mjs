@@ -1,6 +1,6 @@
 export const texts = {
   es: {
-    path: '', privacyPath: 'privacidad/', lang: 'es', label: 'Español',
+    path: '', privacyPath: 'privacidad/', termsPath: 'terminos/', lang: 'es', label: 'Español',
     app: 'Test de reflejos: semáforo',
     title: 'Test de reflejos con semáforo de salida | App para Android',
     description: 'Mide tu tiempo de reacción en milisegundos con un semáforo de salida de carreras. Juego de reflejos rápido y sin registro para Android.',
@@ -27,10 +27,10 @@ export const texts = {
       ['¿Dónde se guardan mis tiempos?', 'En tu móvil. No hace falta crear una cuenta ni dar tu nombre o tu correo.'],
       ['¿Por qué cambia mi tiempo de un móvil a otro?', 'Cada pantalla tarda un poco en mostrar la luz y en detectar el dedo. Para ver si mejoras, compara siempre tiempos hechos con el mismo móvil.'],
     ],
-    end: '¿Listo para la salida?', privacy: 'Política de privacidad', home: 'Volver a la página principal',
+    end: '¿Listo para la salida?', privacy: 'Política de privacidad', terms: 'Términos y condiciones', home: 'Volver a la página principal',
   },
   ca: {
-    path: 'ca/', privacyPath: 'ca/privacitat/', lang: 'ca', label: 'Català',
+    path: 'ca/', privacyPath: 'ca/privacitat/', termsPath: 'ca/termes/', lang: 'ca', label: 'Català',
     app: 'Test de reflexos: semàfor',
     title: 'Test de reflexos amb semàfor de sortida | App per a Android',
     description: 'Mesura el teu temps de reacció en mil·lisegons amb un semàfor de sortida de curses. Joc de reflexos ràpid i sense registre per a Android.',
@@ -57,10 +57,10 @@ export const texts = {
       ['On es guarden els meus temps?', 'Al teu mòbil. No cal crear cap compte ni donar el nom o el correu.'],
       ['Per què canvia el meu temps d’un mòbil a un altre?', 'Cada pantalla triga una mica a mostrar el llum i a detectar el dit. Per veure si millores, compara sempre temps fets amb el mateix mòbil.'],
     ],
-    end: 'A punt per a la sortida?', privacy: 'Política de privacitat', home: 'Torna a la pàgina principal',
+    end: 'A punt per a la sortida?', privacy: 'Política de privacitat', terms: 'Termes i condicions', home: 'Torna a la pàgina principal',
   },
   en: {
-    path: 'en/', privacyPath: 'en/privacy/', lang: 'en', label: 'English',
+    path: 'en/', privacyPath: 'en/privacy/', termsPath: 'en/terms/', lang: 'en', label: 'English',
     app: 'Reaction Time Test: Race Start',
     title: 'Reaction Time Test with Race Start Lights | Android App',
     description: 'Test your reflexes with race start lights and see your reaction time in milliseconds. A quick reflex game for Android with no sign-up.',
@@ -87,6 +87,6 @@ export const texts = {
       ['Where are my times saved?', 'On your phone. You don’t need an account, and you don’t have to give your name or email.'],
       ['Why does my time change from one phone to another?', 'Every screen takes a moment to show the light and detect your finger. To see if you’re improving, compare times set on the same phone.'],
     ],
-    end: 'Ready for the start?', privacy: 'Privacy policy', home: 'Back to the main page',
+    end: 'Ready for the start?', privacy: 'Privacy policy', terms: 'Terms and conditions', home: 'Back to the main page',
   },
 };

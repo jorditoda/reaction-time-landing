@@ -16,7 +16,7 @@ El resultat és a `dist/`, a punt per pujar a qualsevol allotjament. No cal inst
 | `contactEmail` | Correu públic de contacte | Surt marcat com a pendent |
 | `adsAndAnalytics` | `true` quan l'app porti AdMob i Firebase; canvia la política i la pregunta dels anuncis | Amb `false`, textos sense anuncis ni analítiques |
 | `admobPublisherId` | `pub-…` d'AdMob | No es genera `app-ads.txt` |
-| `privacyDate` | Data de l'última versió de la política | |
+| `privacyDate`, `termsDate` | Data de l'última versió de la política i dels termes | |
 
 El programa avisa de tot el que falta.
 
@@ -29,7 +29,7 @@ La primera vegada, a Settings > Pages: Source, «GitHub Actions»; Custom domain
 ## Textos i dibuixos
 
 
-- Textos: `src/texts.mjs` i `src/privacy.mjs`. Dibuixos: `src/art.mjs`. Estils: `static/style.css`.
+- Textos: `src/texts.mjs` i `src/privacy.mjs`, `src/privacy-basic.mjs` i `src/terms.mjs`. Dibuixos: `src/art.mjs`. Estils: `static/style.css`.
 - Lletres: Lilita One i Nunito, amb llicència OFL, servides des de la mateixa web.
 
 Per tenir una còpia de revisió en un sol fitxer: `node tools/preview.mjs` (després de generar `dist/`).
