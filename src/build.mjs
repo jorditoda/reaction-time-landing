@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { texts } from './texts.mjs';
 import { privacy } from './privacy.mjs';
 import { basic } from './privacy-basic.mjs';
-import { terms } from './terms.mjs';
+import { terms, termsAds } from './terms.mjs';
 import * as art from './art.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -97,7 +97,8 @@ function legal(t, kind, title, day, p) {
   const up = '../'.repeat(t[kind].split('/').length - 1);
   const [noName, noMail] = pending[t.lang];
   const date = new Date(day + 'T12:00:00Z').toLocaleDateString(t.lang === 'en' ? 'en-GB' : t.lang, { day: 'numeric', month: 'long', year: 'numeric' });
-  const fill = s => s.replaceAll('{app}', t.app).replaceAll('{date}', date)
+  const [ads, adsNote] = cfg.adsAndAnalytics ? termsAds[t.lang] : ['', ''];
+  const fill = s => s.replaceAll('{adsNote}', adsNote).replaceAll('{ads}', ads).replaceAll('{app}', t.app).replaceAll('{date}', date)
     .replaceAll('{privacy}', `<a href="${up}${t.privacyPath}">${t.privacy.toLowerCase()}</a>`)
     .replaceAll('{dev}', cfg.developerName ? esc(cfg.developerName) : `<mark>${noName}</mark>`)
     .replaceAll('{mail}', cfg.contactEmail ? `<a href="mailto:${esc(cfg.contactEmail)}">${esc(cfg.contactEmail)}</a>` : `<mark>${noMail}</mark>`);

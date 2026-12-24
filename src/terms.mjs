@@ -1,6 +1,13 @@
 // Termes i condicions. {dev}, {mail}, {app}, {date} i {privacy} s'omplen a build.mjs.
 const PLAY = 'https://play.google.com/about/play-terms/';
 
+// Només amb "adsAndAnalytics": true a config.json.
+export const termsAds = {
+  es: [', se mantiene con anuncios', '<p>Los anuncios salen entre partidas y los sirve Google. Los productos y las webs que anuncian son de otras empresas, que responden de ellos.</p>'],
+  ca: [', es manté amb anuncis', '<p>Els anuncis surten entre partides i els serveix Google. Els productes i els webs que anuncien són d’altres empreses, que en responen.</p>'],
+  en: [' and supported by ads', '<p>Ads appear between runs and are served by Google. The products and websites they advertise belong to other companies, which are responsible for them.</p>'],
+};
+
 export const terms = {
   es: {
     description: 'Condiciones de uso de la app Test de reflejos: semáforo y de su página web.',
@@ -8,7 +15,7 @@ export const terms = {
     updated: 'Última actualización: {date}',
     summary: ['Puedes usar la app gratis para tu uso personal.', 'Los tiempos son para jugar: no miden tu salud ni si puedes conducir.', 'Estas condiciones no te quitan ningún derecho como consumidor.'],
     sections: [
-      ['Qué ofrece la app', `<p>Es un juego que mide cuánto tardas en tocar la pantalla cuando un semáforo se pone verde. Es gratis y no necesitas crear una cuenta.</p>`],
+      ['Qué ofrece la app', `<p>Es un juego que mide cuánto tardas en tocar la pantalla cuando un semáforo se pone verde. Es gratis{ads} y no necesitas crear una cuenta.</p>{adsNote}`],
       ['Qué puedes hacer', `<p>Te damos permiso para instalar la app y usarla de forma personal y no comercial. No puedes:</p><ul><li>venderla, alquilarla o publicarla como si fuera tuya;</li><li>modificarla o descompilarla, salvo en los casos en que la ley lo permite;</li><li>usarla para algo ilegal o para dañar el servicio o a otras personas.</li></ul>`],
       ['Qué significan los resultados', `<p>Los tiempos son orientativos. Dependen de tu móvil, de su pantalla y de cómo tocas. No son una prueba médica ni sirven para saber si estás en condiciones de conducir, trabajar o competir. No uses la app mientras conduces.</p>`],
       ['Edad', `<p>La app no está dirigida a menores de 14 años.</p>`],
@@ -28,7 +35,7 @@ export const terms = {
     updated: 'Última actualització: {date}',
     summary: ['Pots fer servir l’app gratis per a ús personal.', 'Els temps són per jugar: no mesuren la teva salut ni si pots conduir.', 'Aquestes condicions no et treuen cap dret com a consumidor.'],
     sections: [
-      ['Què ofereix l’app', `<p>És un joc que mesura quant trigues a tocar la pantalla quan un semàfor es posa verd. És gratuït i no cal crear cap compte.</p>`],
+      ['Què ofereix l’app', `<p>És un joc que mesura quant trigues a tocar la pantalla quan un semàfor es posa verd. És gratuït{ads} i no cal crear cap compte.</p>{adsNote}`],
       ['Què pots fer', `<p>Et donem permís per instal·lar l’app i fer-la servir de manera personal i no comercial. No pots:</p><ul><li>vendre-la, llogar-la o publicar-la com si fos teva;</li><li>modificar-la o descompilar-la, tret dels casos en què la llei ho permet;</li><li>fer-la servir per a res il·legal ni per perjudicar el servei o altres persones.</li></ul>`],
       ['Què volen dir els resultats', `<p>Els temps són orientatius. Depenen del teu mòbil, de la pantalla i de com toques. No són cap prova mèdica ni serveixen per saber si estàs en condicions de conduir, treballar o competir. No facis servir l’app mentre condueixes.</p>`],
       ['Edat', `<p>L’app no està dirigida a menors de 14 anys.</p>`],
@@ -48,7 +55,7 @@ export const terms = {
     updated: 'Last updated: {date}',
     summary: ['You can use the app for free, for personal use.', 'Your times are for fun: they don’t measure your health or your fitness to drive.', 'These terms don’t take away any of your rights as a consumer.'],
     sections: [
-      ['What the app offers', `<p>It’s a game that measures how long you take to tap the screen when the lights turn green. It’s free, and you don’t need an account.</p>`],
+      ['What the app offers', `<p>It’s a game that measures how long you take to tap the screen when the lights turn green. It’s free{ads}, and you don’t need an account.</p>{adsNote}`],
       ['What you can do', `<p>We give you permission to install the app and use it for personal, non-commercial purposes. You may not:</p><ul><li>sell it, rent it out or publish it as your own;</li><li>modify or decompile it, except where the law allows it;</li><li>use it for anything illegal or to harm the service or other people.</li></ul>`],
       ['What the results mean', `<p>Times are approximate. They depend on your phone, its screen and how you tap. They aren’t a medical test and can’t tell you if you’re fit to drive, work or compete. Don’t use the app while driving.</p>`],
       ['Age', `<p>The app isn’t aimed at children under 14.</p>`],

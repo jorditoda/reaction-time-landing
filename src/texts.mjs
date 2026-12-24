@@ -24,7 +24,7 @@ export const texts = {
     qa: [
       ['¿Qué es una salida falsa?', 'Tocar la pantalla antes de que las luces se pongan verdes. Ese intento no cuenta como tiempo y puedes volver a empezar.'],
       ['¿La app tiene anuncios?', 'Sí. Es gratis y se mantiene con anuncios, que salen entre partidas y nunca mientras esperas la luz verde.', 'No. Es gratis y sin anuncios. Si algún día los añadimos, saldrán entre partidas y nunca mientras esperas la luz verde.'],
-      ['¿Dónde se guardan mis tiempos?', 'En tu móvil. No hace falta crear una cuenta ni dar tu nombre o tu correo.'],
+      ['¿Dónde se guardan mis tiempos?', 'Tu historial se guarda en tu móvil. Si aceptas las analíticas, también nos llega el tiempo de cada partida, sin tu nombre ni tu correo.', 'En tu móvil. No hace falta crear una cuenta ni dar tu nombre o tu correo.'],
       ['¿Por qué cambia mi tiempo de un móvil a otro?', 'Cada pantalla tarda un poco en mostrar la luz y en detectar el dedo. Para ver si mejoras, compara siempre tiempos hechos con el mismo móvil.'],
     ],
     end: '¿Listo para la salida?', privacy: 'Política de privacidad', terms: 'Términos y condiciones', more: 'Más apps de Yapplic', moreUrl: 'https://yapplic.com/es/', home: 'Volver a la página principal',
@@ -54,7 +54,7 @@ export const texts = {
     qa: [
       ['Què és una sortida falsa?', 'Tocar la pantalla abans que els llums es posin verds. Aquell intent no compta com a temps i pots tornar a començar.'],
       ['L’app té anuncis?', 'Sí. És gratuïta i es manté amb anuncis, que surten entre partides i mai mentre esperes el llum verd.', 'No. És gratuïta i sense anuncis. Si algun dia n’hi afegim, sortiran entre partides i mai mentre esperes el llum verd.'],
-      ['On es guarden els meus temps?', 'Al teu mòbil. No cal crear cap compte ni donar el nom o el correu.'],
+      ['On es guarden els meus temps?', 'El teu historial es guarda al teu mòbil. Si acceptes les analítiques, també ens arriba el temps de cada partida, sense el teu nom ni el teu correu.', 'Al teu mòbil. No cal crear cap compte ni donar el nom o el correu.'],
       ['Per què canvia el meu temps d’un mòbil a un altre?', 'Cada pantalla triga una mica a mostrar el llum i a detectar el dit. Per veure si millores, compara sempre temps fets amb el mateix mòbil.'],
     ],
     end: 'A punt per a la sortida?', privacy: 'Política de privacitat', terms: 'Termes i condicions', more: 'Més apps de Yapplic', moreUrl: 'https://yapplic.com/ca/', home: 'Torna a la pàgina principal',
@@ -84,7 +84,7 @@ export const texts = {
     qa: [
       ['What is a false start?', 'Tapping the screen before the lights turn green. That attempt doesn’t count as a time, and you can start again.'],
       ['Does the app have ads?', 'Yes. It’s free and supported by ads, which appear between runs and never while you wait for the green light.', 'No. It’s free and has no ads. If we ever add them, they’ll appear between runs and never while you wait for the green light.'],
-      ['Where are my times saved?', 'On your phone. You don’t need an account, and you don’t have to give your name or email.'],
+      ['Where are my times saved?', 'Your history is saved on your phone. If you allow analytics, we also receive the time of each run, without your name or email.', 'On your phone. You don’t need an account, and you don’t have to give your name or email.'],
       ['Why does my time change from one phone to another?', 'Every screen takes a moment to show the light and detect your finger. To see if you’re improving, compare times set on the same phone.'],
     ],
     end: 'Ready for the start?', privacy: 'Privacy policy', terms: 'Terms and conditions', more: 'More apps by Yapplic', moreUrl: 'https://yapplic.com/', home: 'Back to the main page',
