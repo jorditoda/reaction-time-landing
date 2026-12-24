@@ -9,13 +9,13 @@ export const privacy = {
     description: 'Qué datos usa la app Test de reflejos: semáforo, para qué, con quién se comparten y cómo borrarlos.',
     intro: 'Esta política explica qué datos usa la app para Android «{app}» y esta página web. El responsable es {dev}. Para cualquier duda, escribe a {mail}.',
     updated: 'Última actualización: {date}',
-    summary: ['Tus tiempos se guardan en tu móvil.', 'No hay cuentas: no pedimos nombre ni correo.', 'Google recibe datos para mostrar anuncios y medir el uso de la app.'],
+    summary: ['Tu historial se guarda en tu móvil.', 'No hay cuentas: no pedimos nombre ni correo.', 'Google recibe datos para mostrar anuncios y medir el uso de la app.'],
     sections: [
       ['Datos que se quedan en tu móvil', `<p>La app guarda tus tiempos, tu historial, el color del coche y tus ajustes en el propio móvil. No se incluyen en las copias de seguridad de Android.</p>`],
       ['Datos que recibe Google', `<p>La app usa dos servicios de Google, que recogen datos de forma automática:</p>
 <table><thead><tr><th>Servicio</th><th>Qué recoge</th><th>Para qué</th></tr></thead><tbody>
 <tr><th>Google AdMob</th><td>Dirección IP, de la que se puede deducir tu zona aproximada; identificador de publicidad y otros identificadores de la app o del dispositivo; uso de la app y de los anuncios; datos de rendimiento y errores</td><td>Mostrar anuncios, medirlos y evitar fraudes</td></tr>
-<tr><th>Google Analytics para Firebase</th><td>Identificador de la instalación, identificador de publicidad, modelo de móvil, versión de Android, idioma, zona aproximada y acciones en la app, como abrirla o terminar una partida</td><td>Saber cómo se usa la app y mejorarla</td></tr>
+<tr><th>Google Analytics para Firebase</th><td>Identificador de la instalación, identificador de publicidad, modelo de móvil, versión de Android, idioma, país y sesiones; partidas empezadas, dejadas a medias y terminadas, con su tiempo o si hubo salida falsa; récords; anuncios mostrados o que no se cargaron; peticiones de valoración; pantallas que abres; color del coche e idioma que eliges, y cuántas partidas has jugado, por tramos</td><td>Saber cómo se usa la app y mejorarla</td></tr>
 </tbody></table><p>No pedimos tu ubicación exacta, tus contactos, tus fotos ni acceso al micrófono o a la cámara.</p>`],
       ['Tu consentimiento', `<p>Si estás en el Espacio Económico Europeo, el Reino Unido o Suiza, la app te pregunta antes de usar tus datos para anuncios personalizados y analíticas. Esa es la base legal del tratamiento. Puedes cambiar de opinión cuando quieras en las opciones de privacidad de la app, y no afecta a lo que se hizo antes.</p><p>Si dices que no, puedes seguir jugando.</p>`],
       ['Con quién se comparten', `<p>Con Google y, para los anuncios, con los socios publicitarios que aparecen en el formulario de consentimiento. No vendemos tus datos por nuestra cuenta. Google explica ${a(P, 'cómo usa los datos de las apps que utilizan sus servicios')} y publica su propia ${a(G, 'política de privacidad')}.</p><p>Google puede tratar datos fuera de tu país, también en Estados Unidos, con las garantías que describe en su política.</p>`],
@@ -32,13 +32,13 @@ export const privacy = {
     description: 'Quines dades fa servir l’app Test de reflexos: semàfor, per a què, amb qui es comparteixen i com esborrar-les.',
     intro: 'Aquesta política explica quines dades fan servir l’app per a Android «{app}» i aquesta pàgina web. El responsable és {dev}. Per a qualsevol dubte, escriu a {mail}.',
     updated: 'Última actualització: {date}',
-    summary: ['Els teus temps es guarden al teu mòbil.', 'No hi ha comptes: no demanem nom ni correu.', 'Google rep dades per mostrar anuncis i mesurar l’ús de l’app.'],
+    summary: ['El teu historial es guarda al teu mòbil.', 'No hi ha comptes: no demanem nom ni correu.', 'Google rep dades per mostrar anuncis i mesurar l’ús de l’app.'],
     sections: [
       ['Dades que es queden al teu mòbil', `<p>L’app guarda els teus temps, l’historial, el color del cotxe i la configuració al mateix mòbil. No s’inclouen a les còpies de seguretat d’Android.</p>`],
       ['Dades que rep Google', `<p>L’app fa servir dos serveis de Google, que recullen dades de manera automàtica:</p>
 <table><thead><tr><th>Servei</th><th>Què recull</th><th>Per a què</th></tr></thead><tbody>
 <tr><th>Google AdMob</th><td>Adreça IP, de la qual es pot deduir la teva zona aproximada; identificador de publicitat i altres identificadors de l’app o del dispositiu; ús de l’app i dels anuncis; dades de rendiment i errors</td><td>Mostrar anuncis, mesurar-los i evitar fraus</td></tr>
-<tr><th>Google Analytics per a Firebase</th><td>Identificador de la instal·lació, identificador de publicitat, model de mòbil, versió d’Android, idioma, zona aproximada i accions a l’app, com ara obrir-la o acabar una partida</td><td>Saber com es fa servir l’app i millorar-la</td></tr>
+<tr><th>Google Analytics per a Firebase</th><td>Identificador de la instal·lació, identificador de publicitat, model de mòbil, versió d’Android, idioma, país i sessions; partides començades, deixades a mitges i acabades, amb el temps o si hi ha hagut sortida falsa; rècords; anuncis mostrats o que no s’han carregat; peticions de valoració; pantalles que obres; color del cotxe i idioma que tries, i quantes partides has jugat, per trams</td><td>Saber com es fa servir l’app i millorar-la</td></tr>
 </tbody></table><p>No demanem la teva ubicació exacta, els contactes, les fotos ni accés al micròfon o a la càmera.</p>`],
       ['El teu consentiment', `<p>Si ets a l’Espai Econòmic Europeu, al Regne Unit o a Suïssa, l’app et pregunta abans de fer servir les teves dades per a anuncis personalitzats i analítiques. Aquesta és la base legal del tractament. Pots canviar d’opinió quan vulguis a les opcions de privacitat de l’app, i això no afecta el que s’ha fet abans.</p><p>Si dius que no, pots continuar jugant.</p>`],
       ['Amb qui es comparteixen', `<p>Amb Google i, per als anuncis, amb els socis publicitaris que surten al formulari de consentiment. No venem les teves dades pel nostre compte. Google explica ${a(P, 'com fa servir les dades de les apps que utilitzen els seus serveis')} i publica la seva pròpia ${a(G, 'política de privacitat')}.</p><p>Google pot tractar dades fora del teu país, també als Estats Units, amb les garanties que descriu a la seva política.</p>`],
@@ -55,13 +55,13 @@ export const privacy = {
     description: 'What data the Reaction Time Test: Race Start app uses, why, who it is shared with and how to delete it.',
     intro: 'This policy explains what data the Android app “{app}” and this website use. The data controller is {dev}. If you have any questions, write to {mail}.',
     updated: 'Last updated: {date}',
-    summary: ['Your times are saved on your phone.', 'There are no accounts: we don’t ask for your name or email.', 'Google receives data to show ads and measure how the app is used.'],
+    summary: ['Your history is saved on your phone.', 'There are no accounts: we don’t ask for your name or email.', 'Google receives data to show ads and measure how the app is used.'],
     sections: [
       ['Data that stays on your phone', `<p>The app saves your times, your history, your car color and your settings on the phone itself. They aren’t included in Android backups.</p>`],
       ['Data Google receives', `<p>The app uses two Google services, which collect data automatically:</p>
 <table><thead><tr><th>Service</th><th>What it collects</th><th>Why</th></tr></thead><tbody>
 <tr><th>Google AdMob</th><td>IP address, which can be used to estimate your general location; advertising ID and other app or device identifiers; how you use the app and its ads; performance and crash data</td><td>To show ads, measure them and prevent fraud</td></tr>
-<tr><th>Google Analytics for Firebase</th><td>Installation ID, advertising ID, phone model, Android version, language, general location and actions in the app, such as opening it or finishing a run</td><td>To understand how the app is used and improve it</td></tr>
+<tr><th>Google Analytics for Firebase</th><td>Installation ID, advertising ID, phone model, Android version, language, country and sessions; runs started, abandoned and finished, with the time or whether it was a false start; records; ads shown or that failed to load; rating requests; screens you open; the car color and language you pick, and how many runs you’ve played, in ranges</td><td>To understand how the app is used and improve it</td></tr>
 </tbody></table><p>We don’t ask for your exact location, your contacts, your photos or access to the microphone or camera.</p>`],
       ['Your consent', `<p>If you’re in the European Economic Area, the United Kingdom or Switzerland, the app asks you before using your data for personalized ads and analytics. That consent is the legal basis for the processing. You can change your mind at any time in the app’s privacy options, which doesn’t affect what was done before.</p><p>If you say no, you can still play.</p>`],
       ['Who it is shared with', `<p>With Google and, for ads, with the advertising partners listed in the consent form. We don’t sell your data ourselves. Google explains ${a(P, 'how it uses data from apps that use its services')} and publishes its own ${a(G, 'privacy policy')}.</p><p>Google may process data outside your country, including in the United States, with the safeguards described in its policy.</p>`],
