@@ -14,6 +14,7 @@ El resultat és a `dist/`, a punt per pujar a qualsevol allotjament. No cal inst
 | `playUrl` | Enllaç de Google Play | El botó diu «Pròximament» |
 | `developerName` | Nom del desenvolupador, igual que a Google Play | Surt marcat com a pendent |
 | `contactEmail` | Correu públic de contacte | Surt marcat com a pendent |
+| `adsAndAnalytics` | `true` quan l'app porti AdMob i Firebase; canvia la política i la pregunta dels anuncis | Amb `false`, textos sense anuncis ni analítiques |
 | `admobPublisherId` | `pub-…` d'AdMob | No es genera `app-ads.txt` |
 | `privacyDate` | Data de l'última versió de la política | |
 

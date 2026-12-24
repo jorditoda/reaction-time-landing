@@ -3,6 +3,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { texts } from './texts.mjs';
 import { privacy } from './privacy.mjs';
+import { basic } from './privacy-basic.mjs';
 import * as art from './art.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -79,7 +80,7 @@ function landing(t) {
 </div></section>
 <section class="band faq" id="${t.faqId}"><div class="wrap">
 <h2>${t.faq}</h2>
-<dl>${t.qa.map(([q, r]) => `<div><dt>${q}</dt><dd>${r}</dd></div>`).join('\n')}</dl>
+<dl>${t.qa.map(([q, r, noAds]) => [q, cfg.adsAndAnalytics ? r : noAds ?? r]).map(([q, r]) => `<div><dt>${q}</dt><dd>${r}</dd></div>`).join('\n')}</dl>
 </div></section>
 <section class="band end"><div class="wrap"><h2>${t.end}</h2>${cta}</div></section>
 </main>
@@ -87,7 +88,8 @@ function landing(t) {
 }
 
 function policy(t) {
-  const p = privacy[t.lang];
+  const full = privacy[t.lang];
+  const p = cfg.adsAndAnalytics ? full : { ...full, ...basic[t.lang](full.sections) };
   const up = '../'.repeat(t.privacyPath.split('/').length - 1);
   const [noName, noMail] = pending[t.lang];
   const date = new Date(cfg.privacyDate + 'T12:00:00Z').toLocaleDateString(t.lang === 'en' ? 'en-GB' : t.lang, { day: 'numeric', month: 'long', year: 'numeric' });
