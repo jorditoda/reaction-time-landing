@@ -78,6 +78,8 @@ a.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #c79400}
 .end{background:repeating-linear-gradient(var(--grass2) 0 72px,var(--grass) 72px 144px);position:relative;padding-top:calc(clamp(48px,7vw,96px) + 40px)}
 .end::before{content:"";position:absolute;inset:0 0 auto;height:40px;background:repeating-conic-gradient(var(--ink) 0 25%,#fff 0 50%) 0 0/40px 40px}
 .end .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+/* Ocupa tota la fila, sota el títol i el botó. */
+.more{flex-basis:100%;color:var(--ink);font-weight:800;font-size:19px;min-height:44px;display:flex;align-items:center}
 footer{background:var(--ink);color:#fff;padding:28px var(--gutter)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center}
 footer span{margin-right:auto}

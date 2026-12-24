@@ -55,7 +55,7 @@ ${seo}
 <nav class="langs" aria-label="${t.langNav}">${all.map(x => `<a href="${up + x[kind] || './'}" lang="${x.lang}" hreflang="${x.lang}"${x === t ? ' aria-current="page"' : ''}>${x.label}</a>`).join('')}</nav>
 </div></header>
 ${main}
-<footer><div class="wrap"><span>${t.app}</span>${kind === 'path' ? '' : `<a href="${home}">${t.home}</a>`}<a href="${up}${t.termsPath}">${t.terms}</a><a href="${up}${t.privacyPath}">${t.privacy}</a></div></footer>
+<footer><div class="wrap"><span>${t.app}</span>${kind === 'path' ? '' : `<a href="${home}">${t.home}</a><a href="${t.moreUrl}">${t.more}</a>`}<a href="${up}${t.termsPath}">${t.terms}</a><a href="${up}${t.privacyPath}">${t.privacy}</a></div></footer>
 </body>
 </html>
 `;
@@ -83,7 +83,7 @@ function landing(t) {
 <h2>${t.faq}</h2>
 <dl>${t.qa.map(([q, r, noAds]) => [q, cfg.adsAndAnalytics ? r : noAds ?? r]).map(([q, r]) => `<div><dt>${q}</dt><dd>${r}</dd></div>`).join('\n')}</dl>
 </div></section>
-<section class="band end"><div class="wrap"><h2>${t.end}</h2>${cta}</div></section>
+<section class="band end"><div class="wrap"><h2>${t.end}</h2>${cta}<a class="more" href="${t.moreUrl}">${t.more}</a></div></section>
 </main>
 <script type="application/ld+json">${JSON.stringify(ld).replaceAll('<', '\\u003c')}</script>`);
 }
