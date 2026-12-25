@@ -54,6 +54,14 @@ export const hero = t => `<svg viewBox="0 70 300 440" role="img" aria-label="${t
 <g class="car"><g transform="translate(150 350)">${car()}</g></g>${gantryLive}
 ${text(150, 244, 44, t.wait, 'class="waiting" fill="#fff"')}${text(150, 252, 88, t.go, 'class="go" fill="#fff"')}</svg>`;
 
+// Duel: cada persona té mig mòbil, i la meitat de dalt es veu girada.
+export function duel(t) {
+  const d = t.duel;
+  const half = color => `<path d="M92 482v-26h116v26" fill="none" stroke="#fff" stroke-width="7"/><g transform="translate(150 536) scale(.8)">${car(color)}</g>`;
+  const words = (big, small) => text(150, 408, 36, big, 'fill="#fff"') + text(150, 436, 20, small, 'fill="#fff"');
+  return `<svg class="phone" viewBox="0 0 300 620" role="img" aria-label="${d.alt}">${track(20)}<g transform="rotate(180 150 310)">${half('orange')}</g><rect width="300" height="310" fill="#14161b" opacity=".6"/><g transform="rotate(180 150 310)">${words('226 ms', d.rival)}</g>${half('blue')}${words(d.win, '183 ms')}<g transform="translate(0 189)">${gantry(GREEN)}</g></svg>`;
+}
+
 export const oneCar = color => `<svg viewBox="-60 -96 120 196" aria-hidden="true"><path d="M-54-60v-30h108v30" fill="none" stroke="#fff" stroke-width="6"/>${car(color)}</svg>`;
 
 export const icon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="46 46 208 208"><clipPath id="r"><rect x="46" y="46" width="208" height="208" rx="46"/></clipPath><g clip-path="url(#r)">${track(30)}<g transform="translate(150 206) scale(1.1)">${car()}</g><rect x="66" y="58" width="168" height="58" rx="14" fill="#1d1d2e"/>${[98, 150, 202].map(x => `<circle cx="${x}" cy="87" r="21" fill="#0f1014"/><circle cx="${x}" cy="87" r="17" fill="${GREEN}"/>`).join('')}</g></svg>`;

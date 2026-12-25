@@ -75,6 +75,13 @@ function landing(t) {
 <ol class="steps">${t.steps.map(([k, h, p]) => `<li>${art.screen(k, t)}<h3>${h}</h3><p>${p}</p></li>`).join('\n')}</ol>
 <p class="note">${t.note}</p>
 </div></section>
+<section class="band duel" id="${t.duel.id}"><div class="wrap">
+${art.duel(t)}
+<div><h2>${t.duel.title}</h2><p>${t.duel.text}</p>
+<ul>${t.duel.formats.map(f => `<li>${f}</li>`).join('')}</ul>
+<h2>${t.modes.title}</h2>
+<dl>${t.modes.list.map(([n, x]) => `<div><dt>${n}</dt><dd>${x}</dd></div>`).join('')}</dl><p>${t.modes.note}</p></div>
+</div></section>
 <section class="band colors"><div class="wrap">
 <h2>${t.colors}</h2><p>${t.colorsText}</p>
 <ul>${Object.keys(art.CARS).map(c => `<li>${art.oneCar(c)}${t.colorNames[c]}</li>`).join('')}</ul>
