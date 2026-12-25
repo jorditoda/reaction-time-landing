@@ -15,6 +15,7 @@ El resultat és a `dist/`, a punt per pujar a qualsevol allotjament. No cal inst
 | `developerName` | Nom del desenvolupador, igual que a Google Play | Surt marcat com a pendent |
 | `contactEmail` | Correu públic de contacte | Surt marcat com a pendent |
 | `adsAndAnalytics` | `true` quan l'app porti AdMob i Firebase; canvia la política i la pregunta dels anuncis | Amb `false`, textos sense anuncis ni analítiques |
+| `online` | `true` quan l'app porti les partides en línia (1.3.0); afegeix l'apartat a la política | La política no en parla |
 | `admobPublisherId` | `pub-…` d'AdMob | No es genera `app-ads.txt` |
 | `privacyDate`, `termsDate` | Data de l'última versió de la política i dels termes | |
 
@@ -37,3 +38,9 @@ Per tenir una còpia de revisió en un sol fitxer: `node tools/preview.mjs` (des
 ## Activar la versió amb anuncis
 
 Quan es publiqui l'app 1.2.0, a `config.json`: `adsAndAnalytics` a `true`, i `privacyDate` i `termsDate` amb la data d'aquell dia. Abans, comprova que la retenció de Google Analytics sigui de 2 mesos.
+
+## Activar les partides en línia
+
+La pàgina `/r/` rep els enllaços dels reptes i de les partides privades i obre l'app. Ha d'estar publicada abans de l'app 1.3.0. El text és a `src/invite.mjs`.
+
+Quan es publiqui la 1.3.0, a `config.json`: `online` a `true` i `privacyDate` amb la data d'aquell dia. Demana que `adsAndAnalytics` ja sigui `true`.
