@@ -5,12 +5,16 @@ import { texts } from './texts.mjs';
 import { privacy } from './privacy.mjs';
 import { basic } from './privacy-basic.mjs';
 import { terms, termsAds } from './terms.mjs';
+import { online } from './privacy-online.mjs';
+import { invitePage } from './invite.mjs';
 import * as art from './art.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
 const cfg = JSON.parse(readFileSync(join(root, 'config.json'), 'utf8'));
 const site = cfg.siteUrl.replace(/\/+$/, '');
+// La política sense anuncis diu que l'app no envia res: amb partides en línia seria mentida.
+if (cfg.online && !cfg.adsAndAnalytics) throw new Error('config.json: "online" necessita "adsAndAnalytics".');
 const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const all = Object.values(texts);
 const icon = art.icon.replace('<svg ', '<svg aria-hidden="true" ');
@@ -96,7 +100,11 @@ ${art.duel(t)}
 }
 
 function policy(t) {
-  const full = privacy[t.lang];
+  let full = privacy[t.lang];
+  if (cfg.online) {
+    const { summary, section } = online[t.lang];
+    full = { ...full, summary: [...full.summary, summary], sections: full.sections.toSpliced(2, 0, section) };
+  }
   return legal(t, 'privacyPath', t.privacy, cfg.privacyDate, cfg.adsAndAnalytics ? full : { ...full, ...basic[t.lang](full.sections) });
 }
 
@@ -121,6 +129,7 @@ rmSync(dist, { recursive: true, force: true });
 cpSync(join(root, 'static'), dist, { recursive: true });
 for (const t of all) { out(t.path + 'index.html', landing(t)); out(t.privacyPath + 'index.html', policy(t)); out(t.termsPath + 'index.html', legal(t, 'termsPath', t.terms, cfg.termsDate, terms[t.lang])); }
 out('icon.svg', art.icon);
+out('r/index.html', invitePage({ icon, playUrl: cfg.playUrl, site, esc }));
 out('robots.txt', `User-agent: *\nAllow: /\n${site ? `Sitemap: ${site}/sitemap.xml\n` : ''}`);
 if (site) out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${all.flatMap(t => [t.path, t.privacyPath, t.termsPath]).map(p => `<url><loc>${site}/${p}</loc></url>`).join('\n')}\n</urlset>\n`);
 if (cfg.admobPublisherId) out('app-ads.txt', `google.com, ${cfg.admobPublisherId}, DIRECT, f08c47fec0942fa0\n`);
