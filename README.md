@@ -36,4 +36,4 @@ Per tenir una còpia de revisió en un sol fitxer: `node tools/preview.mjs` (des
 
 ## Activar la versió amb anuncis
 
-Quan es publiqui l'app 1.1.0, a `config.json`: `adsAndAnalytics` a `true`, i `privacyDate` i `termsDate` amb la data d'aquell dia. Abans, comprova que la retenció de Google Analytics sigui de 2 mesos.
+Quan es publiqui l'app 1.2.0, a `config.json`: `adsAndAnalytics` a `true`, i `privacyDate` i `termsDate` amb la data d'aquell dia. Abans, comprova que la retenció de Google Analytics sigui de 2 mesos.
