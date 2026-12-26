@@ -3,7 +3,7 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.yapplic.reactiontime",
   "developerName": "Yapplic",
   "contactEmail": "info@yapplic.com",
-  "adsAndAnalytics": false,
+  "adsAndAnalytics": true,
   "admobPublisherId": "pub-3158964065989249",
   "privacyDate": "2026-12-26",
   "termsDate": "2026-12-26"
