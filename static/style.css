@@ -129,3 +129,12 @@ mark{background:var(--yellow);padding:1px 6px;border-radius:5px}
 .legal tr{display:block;padding:12px 0;border-bottom:2px solid #c3d6a8}
 .legal tbody th,.legal td{display:block;width:auto;border:0;padding:3px 0}
 }
+
+.invite{min-height:100vh;display:grid;place-items:center;padding:32px 20px;background:repeating-linear-gradient(var(--grass2) 0 72px,var(--grass) 72px 144px)}
+.invite main{width:min(100%,460px);background:#fff;border-radius:28px;box-shadow:0 10px 0 rgb(32 35 43/.16);padding:32px 28px;display:grid;justify-items:center;gap:18px;text-align:center}
+.invite svg{width:88px;height:88px}
+.invite h1{font-size:clamp(32px,9vw,42px)}
+.invite .code{font:400 46px/1 "Lilita One",Impact,sans-serif;letter-spacing:4px}
+.invite [hidden]{display:none}
+.invite .install{font-weight:800;font-size:19px;min-height:44px;display:flex;align-items:center}
+.invite .after{font-size:15px}
